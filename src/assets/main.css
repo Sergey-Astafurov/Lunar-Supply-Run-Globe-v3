@@ -1,0 +1,5 @@
+@import './base.css';
+
+body {
+  min-width: 1100px;
+}
